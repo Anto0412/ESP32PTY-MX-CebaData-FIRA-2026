@@ -1,0 +1,12 @@
+{
+  "expected_sha256": "e50dcc9940bff728a70b212dbf8f85a20c8c2ea2ecf61837e76f21ee2328cd4d",
+  "current_sha256": "e50dcc9940bff728a70b212dbf8f85a20c8c2ea2ecf61837e76f21ee2328cd4d",
+  "hash_match": true,
+  "semantic_status": "PREDICTIONS_IDENTICAL_TO_FROZEN_SNAPSHOT",
+  "max_raw_prediction_difference": 4.920634566474291e-09,
+  "mean_raw_prediction_difference": 2.44992308173011e-09,
+  "feature_count": 39,
+  "version": "agrocebada_rf_v2",
+  "training_rows": 138,
+  "hidden_rows": 59
+}

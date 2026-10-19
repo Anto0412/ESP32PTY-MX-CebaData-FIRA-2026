@@ -1,0 +1,22 @@
+{
+  "project": "AgroCebada 2026",
+  "champion": "final_v2",
+  "champion_status": "FROZEN",
+  "model_selection": "CLOSED",
+  "promotion_decision": "KEEP_FINAL_V2",
+  "model_sha256": "e50dcc9940bff728a70b212dbf8f85a20c8c2ea2ecf61837e76f21ee2328cd4d",
+  "bundle_version": "agrocebada_rf_v2",
+  "training_rows": 138,
+  "hidden_rows": 59,
+  "feature_count": 39,
+  "n_estimators": 500,
+  "max_raw_prediction_difference_t_ha": 4.920636342831131e-09,
+  "semantic_tolerance_t_ha": 1e-08,
+  "max_submission_difference_t_ha": 4.996031746440366e-05,
+  "hidden_targets_used_for_selection": false,
+  "challenger_decisions": {
+    "temporal": "NO_TEMPORAL_CHALLENGER_PASSED",
+    "soil": "NO_SOIL_CHALLENGER_PASSED",
+    "spatial": "NO_ACTIONABLE_SPATIAL_RESIDUAL_SIGNAL"
+  }
+}

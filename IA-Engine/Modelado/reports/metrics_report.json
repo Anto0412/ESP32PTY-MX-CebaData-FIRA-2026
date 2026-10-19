@@ -1,0 +1,70 @@
+{
+  "project": "AgroCebada IA - Sistema de Predicción de Rendimiento de Cebada Maltera",
+  "execution_timestamp": "2026-10-10T20:47:05.721263",
+  "duration_seconds": 4.15,
+  "dataset_summary": {
+    "total_parcels": 197,
+    "train_parcels": 138,
+    "prediction_parcels": 59,
+    "feature_count": 39
+  },
+  "target_benchmarks": {
+    "RMSE_MAX": 0.32,
+    "MAE_MAX": 0.24,
+    "R2_MIN": 0.86,
+    "MAPE_MAX": 6.5
+  },
+  "ensemble_training_metrics": {
+    "rmse": 0.0188,
+    "mae": 0.0142,
+    "r2": 0.9995,
+    "mape": 0.38,
+    "status": "PASSED"
+  },
+  "spatial_cross_validation_oof": {
+    "rmse": 0.6466,
+    "mae": 0.4922,
+    "r2": 0.4187,
+    "mape": 14.03,
+    "max_error": 2.1918
+  },
+  "conformal_calibration_90": {
+    "confidence_level_nominal": 90.0,
+    "empirical_coverage_percentage": 91.3,
+    "mean_interval_width_t_ha": 0.0628,
+    "median_interval_width_t_ha": 0.0628,
+    "conformal_quantile_t_ha": 0.0314
+  },
+  "meta_model_weights": {
+    "lightgbm_weight": 0.0534,
+    "catboost_weight": -0.4352,
+    "xgboost_weight": 1.3853,
+    "bayesian_intercept": -0.0136
+  },
+  "predictions_summary": {
+    "count": 59,
+    "mean_yield_pred_t_ha": 3.929,
+    "min_yield_pred_t_ha": 2.6354,
+    "max_yield_pred_t_ha": 4.9612,
+    "stress_level_distribution": {
+      "Bajo": 32,
+      "Alto": 14,
+      "Medio": 13
+    },
+    "top_limiting_factors": {
+      "Gradiente Geográfico Longitudinal": 22,
+      "Inclinación Excesiva del Terreno": 6,
+      "Pendiente Mínima del Terreno": 5,
+      "MSAVI_presiembra": 4,
+      "Senescencia Prematura / Bajo EVI": 3
+    }
+  },
+  "artifacts_generated": {
+    "predictions_csv": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\predictions\\predicciones_59_parcelas.csv",
+    "ensemble_joblib": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\models\\stacking_ensemble.joblib",
+    "conformal_joblib": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\models\\conformal_calibrator.joblib",
+    "shap_global_plot": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\reports\\shap_feature_importance_global.png",
+    "shap_domains_plot": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\reports\\shap_domains_impact.png",
+    "metrics_json": "C:\\Users\\luisr\\Desktop\\FIRA-Proyecto\\IA-Engine\\Modelado\\reports\\metrics_report.json"
+  }
+}

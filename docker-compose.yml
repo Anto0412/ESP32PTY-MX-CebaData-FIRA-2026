@@ -1,0 +1,27 @@
+﻿services:
+  backend:
+    build:
+      context: .
+      dockerfile: Backend/Dockerfile
+    container_name: cebadata-backend
+    ports:
+      - "8000:8000"
+    environment:
+      AGRO_DATA_DIR: /app/Limpieza/data/processed
+      AGRO_MODEL_PATH: /app/IA-Engine/Modelado/models/final_v2/random_forest_agrocebada_v2.joblib
+      AGRO_CORS_ORIGINS: '["http://localhost:3000","http://127.0.0.1:3000"]'
+    volumes:
+      - ./Limpieza/data/processed:/app/Limpieza/data/processed:ro
+      - ./IA-Engine/Modelado/models/final_v2:/app/IA-Engine/Modelado/models/final_v2:ro
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./Frontend
+      dockerfile: Dockerfile
+    container_name: cebadata-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
