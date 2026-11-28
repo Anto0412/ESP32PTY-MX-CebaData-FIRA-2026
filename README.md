@@ -127,6 +127,8 @@ Para una reproducción completa con datos locales, consulte `docs/INSTALACION.md
 
 ## Documentación
 
+- [Engineering portfolio case study / Caso de estudio profesional](docs/PORTFOLIO.md)
+
 - `docs/INSTALACION.md`
 - `docs/EJECUCION.md`
 - `docs/ARQUITECTURA.md`
